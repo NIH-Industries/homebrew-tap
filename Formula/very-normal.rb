@@ -1,25 +1,25 @@
 class VeryNormal < Formula
   desc "A terminal typing tutor that makes a keyboard layout from your own typing and moves you to it from the layout you type on now, a few keys at a time"
   homepage "https://github.com/NIH-Industries/very-normal"
-  version "0.7.0"
+  version "0.8.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/NIH-Industries/very-normal/releases/download/v0.7.0/very-normal-aarch64-apple-darwin.tar.xz"
-      sha256 "c5b78bd1faade0d1502a35ca88e22877617906a12abe1425a3c066a046a4c299"
+      url "https://github.com/NIH-Industries/very-normal/releases/download/v0.8.0/very-normal-aarch64-apple-darwin.tar.xz"
+      sha256 "ab8e8cc17f45d40a62ea451c5abe0f741ac2014e72391b4ba4e9b61db3ef1792"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/NIH-Industries/very-normal/releases/download/v0.7.0/very-normal-x86_64-apple-darwin.tar.xz"
-      sha256 "65083c70994cedaac8999aaa8cab2b505a88912dc649f9b81c30f737a944d17a"
+      url "https://github.com/NIH-Industries/very-normal/releases/download/v0.8.0/very-normal-x86_64-apple-darwin.tar.xz"
+      sha256 "6e9091a2c1771c36c50b76e22eaedebbb6e805cc71265d21dc46977b6b907815"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/NIH-Industries/very-normal/releases/download/v0.7.0/very-normal-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b885afa5ee8c2a67e36075b18755aa5e895fcfd210551ae5e0e7f7639e8bbf78"
+      url "https://github.com/NIH-Industries/very-normal/releases/download/v0.8.0/very-normal-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "2c97ece906b6635a133da7cba8000ed8c88dee3ccb0dc88d81e8c102ab91a2ec"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/NIH-Industries/very-normal/releases/download/v0.7.0/very-normal-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "71bd62d0004039538243b5eecf78ebd02f83d436162543041f384014d0551c73"
+      url "https://github.com/NIH-Industries/very-normal/releases/download/v0.8.0/very-normal-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "7a72b980dd5710e3204c70c8fc0bf4be75eb8e0f26f93306b493a2a8fe29545d"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
