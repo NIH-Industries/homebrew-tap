@@ -1,6 +1,6 @@
 cask "adequate" do
-  version "0.2.2"
-  sha256 "ea4a532dbb9204f7d5c323fd66586fe1e05cfe55976968c33c475417817b08a2"
+  version "0.2.3"
+  sha256 "54bf989a9cf24bdc2a9b351d2925da1959251157eb9ac69a0ad18712d52e8d4d"
 
   url "https://github.com/NIH-Industries/adequate/releases/download/v#{version}/Adequate-#{version}.zip"
   name "Adequate"
