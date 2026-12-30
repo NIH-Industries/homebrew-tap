@@ -19,4 +19,5 @@ brew install nih-industries/tap/world-txt
 brew install --cask nih-industries/tap/adequate
 brew install --cask nih-industries/tap/bare-minimum
 brew install --cask nih-industries/tap/font-mote-mono
+brew install --cask nih-industries/tap/segue-app
 ```
