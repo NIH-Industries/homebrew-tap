@@ -1,8 +1,8 @@
 class Segue < Formula
   desc "Gets a music collection ready for the Segue apps, and plays it with crossfades"
   homepage "https://github.com/NIH-Industries/segue"
-  url "https://github.com/NIH-Industries/segue/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "93396f301c89c88b86f174c50833673f4e5590bdc0dbc00e3b6c0eb394adee8f"
+  url "https://github.com/NIH-Industries/segue/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "1a3b07d221c2009b478940919e57caa14df404cb165910128e1a4dc5dbf90cb6"
   license "MIT"
 
   depends_on "ffmpeg"
@@ -24,6 +24,11 @@ class Segue < Formula
   resource "rexml" do
     url "https://rubygems.org/gems/rexml-3.5.3.gem"
     sha256 "ba00c7031849b0b8a9f5d950da713c806fef2aee7e74e8f44f1320d9b261d510"
+  end
+
+  resource "rqrcode_core" do
+    url "https://rubygems.org/gems/rqrcode_core-2.1.0.gem"
+    sha256 "f303b85df89c1b8fc5ee8dc19808c9dc4330e6329b660d99d4a8cbb36ca13051"
   end
 
   resource "sqlite3" do
