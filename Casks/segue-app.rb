@@ -16,10 +16,16 @@ cask "segue-app" do
 
   app "Segue.app"
 
-  uninstall quit: "name.ryall.segue-mac"
+  # It was segue-mac up to 0.3.0.
+  uninstall quit: [
+    "name.ryall.segue",
+    "name.ryall.segue-mac",
+  ]
 
   zap trash: [
+    "~/Library/Application Scripts/name.ryall.segue",
     "~/Library/Application Scripts/name.ryall.segue-mac",
+    "~/Library/Containers/name.ryall.segue",
     "~/Library/Containers/name.ryall.segue-mac",
   ]
 end
