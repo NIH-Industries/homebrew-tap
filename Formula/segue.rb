@@ -1,8 +1,8 @@
 class Segue < Formula
   desc "Gets a music collection ready for the Segue apps, and plays it with crossfades"
   homepage "https://github.com/NIH-Industries/segue"
-  url "https://github.com/NIH-Industries/segue/archive/refs/tags/v0.6.1.tar.gz"
-  sha256 "81d9254ced49b2151e65df8c5501a54c2e56f8c7d0bff8a6ac6be175dc5feece"
+  url "https://github.com/NIH-Industries/segue/archive/refs/tags/v0.7.0.tar.gz"
+  sha256 "ffb3d39fa3dbf848d482845bf805c4c9b57f716a3293a292389434f70f8171e0"
   license "MIT"
 
   depends_on "ffmpeg"
