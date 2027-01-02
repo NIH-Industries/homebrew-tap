@@ -1,6 +1,6 @@
 cask "segue-app" do
-  version "0.1.2"
-  sha256 "989a29582776a8a8b54117d237500027a3f384d70e4b9ecedc261e2bbc723a4a"
+  version "0.2.0"
+  sha256 "415c64465c7d782c87bcdb398fdd4d93562da56545cc087fe1e8e5d5c4168fef"
 
   url "https://github.com/NIH-Industries/segue-apple/releases/download/v#{version}/Segue-#{version}.zip"
   name "Segue"
